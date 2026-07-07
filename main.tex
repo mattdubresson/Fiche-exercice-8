@@ -1,0 +1,442 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+\usepackage{geometry}
+\geometry{margin=2cm}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\pagestyle{fancy}
+
+
+% Triangle de Pascal
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}   % si ton éditeur en utf-8
+\usepackage[french]{babel}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,decorations.pathreplacing}
+
+% Nettoyer les styles par défaut
+\fancyhf{}
+
+% En-têtes
+\fancyhead[L]{Fiches d'exercices pour Clément} % à gauche
+\fancyhead[R]{Matteo Dubresson} % à droite
+
+% Pieds de page
+\fancyfoot[C]{\thepage} % numéro de page centré
+
+%Titre et généralités
+\title{Fiche d'exercices \\ pour Clément Bée (8)}
+\date{}
+\author{Sujet d'entrainement baccalauréat}
+
+%Espace entre les subsections
+\titlespacing*{\subsection}{0pt}{5ex plus 0.5ex minus 0.2ex}{1.5ex plus 0.2ex}
+
+
+
+\begin{document}
+
+
+\maketitle
+
+\vspace{2cm}
+
+\tableofcontents
+
+\vspace{2cm}
+
+\section*{Consignes}
+
+L'usage de la calculatrice est autorisée. Toute réponse non justifiée ne sera pas prise en compte. La qualité de la rédaction et de la clareté de la copie doit être considérée comme primordiale par le candidat, si ce dernier ne veut pas louper son bac. J'écris juste ça pour faire genre, mais il y a une chance sur deux pour que tu ne le lise même pas. Bon courrage.  
+
+
+\newpage
+
+\section*{Exercice 1}
+\addcontentsline{toc}{section}{Exercice 1 : Probabilités}
+
+Une plateforme de diffusion musicale propose trois types d'abonnements : « Étudiant »,
+« Classique » et « Famille ». Elle propose également une option « Écoute hors-ligne » qu'on
+peut activer pour chaque type d'abonnement et qui permet de télécharger de la musique.
+
+Une étude statistique menée sur les abonnés a permis d'établir que :
+
+\begin{itemize}
+\item 25\,\% des abonnés ont choisi l'abonnement « Étudiant » et 15\,\% ont choisi l'abonnement « Famille » ;
+\item 45\,\% des abonnés « Étudiant » ont activé l'option « Écoute hors-ligne » ;
+\item 30\,\% des abonnés « Classique » ont activé l'option « Écoute hors-ligne » ;
+\item 12\,\% des abonnés ont choisi l'abonnement « Famille » et ont activé l'option « Écoute hors-ligne ».
+\end{itemize}
+
+On prélève au hasard le profil d'un abonné et on considère les événements suivants :
+
+\begin{itemize}
+\item $E$ : l'abonné a choisi l'abonnement « Étudiant » ;
+\item $C$ : l'abonné a choisi l'abonnement « Classique » ;
+\item $F$ : l'abonné a choisi l'abonnement « Famille » ;
+\item $H$ : l'abonné a activé l'option « Écoute hors-ligne ».
+\end{itemize}
+
+\subsection*{Partie A}
+
+\begin{enumerate}
+\item Recopier l'arbre de probabilités suivant, en complétant les pointillés.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{image2.png}
+    \label{fig:placeholder}
+\end{figure}
+\item Calculer la valeur exacte de $P(E \cap H)$.
+\item Démontrer que la probabilité qu'un abonné ait activé l'option « Écoute hors-ligne » est de $0{,}4125$.
+\item Un abonné a activé l'option « Écoute hors-ligne ». Déterminer la probabilité qu'il ait choisi l'abonnement « Étudiant ». On arrondira le résultat au millième.
+\end{enumerate}
+
+\subsection*{Partie B}
+
+On choisit huit abonnés de cette plateforme, au hasard et de manière indépendante. On considère qu'il y a suffisamment d'abonnés pour que ce choix soit assimilé à un tirage avec remise.
+
+On note $X$ la variable aléatoire donnant le nombre d'abonnés ayant activé l'option « Écoute hors-ligne ».
+
+\begin{enumerate}
+\item Pourquoi peut-on dire que la variable aléatoire $X$ suit une loi binomiale ? Préciser ses paramètres.
+\item Calculer la probabilité qu'aucun de ces huit abonnés n'ait activé l'option « Écoute hors-ligne ». On arrondira le résultat au millième.
+\item Dans cette question, $n$ est un entier naturel non nul.
+
+On s'intéresse à un échantillon de $n$ abonnés, qu'on assimile à un tirage avec remise.
+
+On note $q_n$ la probabilité qu'au moins un abonné de cet échantillon ait activé l'option « Écoute hors-ligne ».
+
+\begin{enumerate}
+\item Démontrer que, pour tout entier naturel non nul,
+\[
+q_n = 1 - 0{,}5875^n.
+\]
+
+\item Déterminer la plus petite valeur de $n$ telle que la probabilité qu'au moins un abonné de l'échantillon ait activé l'option « Écoute hors-ligne » soit supérieure ou égale à $99{,}9\,\%$.
+\end{enumerate}
+
+\end{enumerate}
+
+\subsection*{Partie C}
+
+La plateforme propose les tarifs mensuels suivants :
+
+\begin{itemize}
+\item Abonnement « Étudiant » : 5 € par mois ;
+\item Abonnement « Classique » : 10 € par mois ;
+\item Abonnement « Famille » : 16 € par mois ;
+\item Option « Écoute hors-ligne » : 2 € de plus par mois quel que soit l'abonnement choisi.
+\end{itemize}
+
+On note $Y$ la variable aléatoire égale au montant payé mensuellement par un abonné.
+
+\begin{enumerate}
+\item Donner les six valeurs possibles prises par la variable aléatoire $Y$.
+\item Dresser le tableau décrivant la loi de probabilité de la variable aléatoire $Y$.
+\item Démontrer que l'espérance mathématique de la variable aléatoire $Y$ vaut $10{,}475$ et interpréter ce résultat dans le contexte.
+\item Calculer la variance de la variable aléatoire $Y$, arrondie au centième.
+\item Une plateforme vidéo propose les mêmes types d'abonnements. On note $Z$ la variable aléatoire égale au montant payé mensuellement par un abonné à cette plateforme vidéo.
+
+On admet que l'espérance de la variable aléatoire $Z$ vaut $9$ et son écart-type $2$.
+
+\begin{enumerate}
+\item Calculer la variance de la variable aléatoire $Z$.
+\item Un responsable affirme que si on interroge un abonné de cette plateforme vidéo au hasard, il y a au moins 50\,\% de chances pour que le prix de son abonnement soit strictement compris entre 6 et 12 euros.
+
+Justifier cette affirmation.
+\end{enumerate}
+\end{enumerate}
+
+\newpage
+
+\section*{Exercice 2}
+\addcontentsline{toc}{section}{Exercice 2 : Analyse discrète, equations différentielles, calcul différentiel}
+La perche-soleil est une espèce de poisson envahissante. Un plan de lutte contre la prolifération de cette espèce est mis en place et on étudie dans cet exercice deux modèles d'évolution de la population de perches-soleil dans un étang naturel.
+
+On estime que, dans cet étang, le nombre de perches-soleil s'élève à $4000$ individus au $1^{\mathrm{er}}$ janvier 2025.
+
+\subsection*{Partie A : étude d'un modèle discret}
+
+Dans cette partie, on modélise le nombre de perches-soleil dans l'étang par une suite $(u_n)$.
+
+Pour tout entier naturel $n$, $u_n$ désigne le nombre de perches-soleil, exprimé en millier, dans l'étang au $1^{\mathrm{er}}$ janvier de l'année $2025+n$.
+
+La suite $(u_n)$ est définie par :
+
+\[
+u_0 = 4
+\]
+
+et pour tout entier naturel $n$ :
+
+\[
+u_{n+1}=4-\frac{4}{u_n}.
+\]
+
+On admet que cette suite est bien définie et qu'en particulier pour tout entier $n$, $u_n>0$.
+
+\begin{enumerate}
+\item Calculer le nombre de perches-soleil au $1^{\mathrm{er}}$ janvier 2026 donné par ce modèle.
+
+\item On note $h$ la fonction définie sur l'intervalle $]0;+\infty[$ par
+\[
+h(x)=4-\frac{4}{x}.
+\]
+
+\begin{enumerate}
+\item Justifier que la fonction $h$ est croissante sur l'intervalle $]0;+\infty[$.
+\item Démontrer que pour tout entier naturel $n$ :
+\[
+2 \le u_{n+1} \le u_n \le 4.
+\]
+\item En déduire que la suite $(u_n)$ est convergente, et déterminer sa limite, qu'on notera $\ell$.
+\item Ce modèle prévoit-il une élimination à long terme de l'espèce envahissante ?
+\end{enumerate}
+
+\item On considère le script Python ci-dessous.
+
+\begin{enumerate}
+\item Soit $s$ un réel appartenant à l'intervalle $]2;4[$.
+
+Recopier et compléter ce script de sorte qu'il renvoie, après exécution, le plus petit entier $n$ tel que $u_n<s$.
+
+\begin{verbatim}
+def population(s):
+    u=...
+    n=...
+    while ... :
+        ...
+    return n
+\end{verbatim}
+
+\item Quelle valeur renvoie la commande \texttt{population(2.2)} ?
+
+Interpréter ce résultat dans le contexte de l'exercice.
+\end{enumerate}
+
+\end{enumerate}
+
+\subsection*{Partie B : étude d'un modèle continu}
+
+On note $t$ le temps écoulé, exprimé en année, à partir du $1^{\mathrm{er}}$ janvier 2025.
+
+L'évolution du nombre de perches-soleil, exprimé en millier, est modélisée par la fonction $p$ telle que :
+
+\begin{itemize}
+\item la fonction $p$ est définie et dérivable sur l'intervalle $[0;+\infty[$ ;
+\item $p(0)=4$ ;
+\item la fonction $p$ est solution de l'équation différentielle
+\[
+y'+y=2.
+\]
+\end{itemize}
+
+\begin{enumerate}
+\item Donner l'ensemble des solutions de l'équation.
+\item En déduire que l'expression de la fonction $p$ sur l'intervalle $[0;+\infty[$ est
+\[
+p(t)=2e^{-t}+2.
+\]
+\item Ce modèle prévoit-il une élimination à long terme de l'espèce envahissante ?
+\end{enumerate}
+
+
+Extrait de code
+\subsection*{Partie C : étude d'un modèle d'éradication}
+
+Face à la persistance de la population de perches-soleil constatée dans les modèles précédents, la réserve décide d'introduire un plan de prélèvement intensif. On modélise désormais la population par une fonction $f$ définie et dérivable sur $[0~;~+\infty[$, où $f(t)$ représente la population en milliers d'individus au bout de $t$ années :
+\[ f(t) = 4e^{-t} - t e^{-t} + e^{-2t} \]
+
+\begin{enumerate}
+
+    \item déterminer la valeur de l'intégrale : \[ \int_{0}^{x} t e^{-t} \, \mathrm{d}t \]
+    \item En déduire que pour tout $x > 0$ : \[ \int_{0}^{x} f(t) \, \mathrm{d}t = 6 - (x + 2)e^{-x} - 4e^{-2x} \]
+
+\end{enumerate}
+
+On souhaite évaluer la population moyenne de perches-soleil entre l'instant initial $t=0$ et une année $x > 0$. On rappelle que cette valeur moyenne est donnée par :
+\[ M(x) = \frac{1}{x} \int_{0}^{x} f(t) \, \mathrm{d}t \]
+
+\begin{enumerate}
+        \item Déterminer la limite de la population moyenne $M(x)$ lorsque $x$ tend vers $+\infty$. \textit{Interpréter ce résultat mathématique surprenant au vu de la décroissance de la population.}
+        \item Déterminer la limite de $f(t)$ lorsque $t$ tend vers $+\infty$.
+        \item Conclure sur l'efficacité, à long terme, de l'élimination de l'espèce envahissante. Comparer son efficacité par rapport aux modèles des parties A et B.
+\end{enumerate}
+
+
+\section*{Exercice 3}
+\addcontentsline{toc}{section}{Exercice 3 : géométrie}
+Dans cet exercice l'unité est le cm.
+
+On considère une pyramide à base carrée $SABCD$.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\linewidth]{image3.png}
+    \label{fig:placeholder}
+\end{figure}
+Dans cette figure :
+
+\begin{itemize}
+\item $AB=BC=CD=DA=OS=2$ cm ;
+\item $I$ est le milieu de $[CD]$, $J$ le milieu de $[BC]$ et $K$ le milieu de $[OS]$.
+\end{itemize}
+
+L'espace est muni du repère orthonormé $(O; \overrightarrow{OI},\overrightarrow{OJ},\overrightarrow{OK})$.
+
+On admet que
+\[
+B(-1;1;0), \qquad C(1;1;0), \qquad S(0;0;2).
+\]
+
+
+\subsection*{Partie A}
+
+\begin{enumerate}
+\item Donner les coordonnées des points $A$ et $D$.
+\item Calculer le produit scalaire $\overrightarrow{SC}\cdot\overrightarrow{SB}$.
+\item En déduire la mesure de l'angle $\widehat{BSC}$ arrondie au dixième de degré près.
+\end{enumerate}
+
+\subsection*{Partie B}
+
+On se propose dans cette partie de déterminer la distance du point $O$ au plan $(SBC)$.
+
+On considère le vecteur
+\[
+\vec n=
+\begin{pmatrix}
+0\\
+2\\
+1
+\end{pmatrix}.
+\]
+
+\begin{enumerate}
+\item
+\begin{enumerate}
+\item Justifier que le vecteur $\vec n$ est normal au plan $(SBC)$.
+\item En déduire qu'une équation cartésienne du plan $(SBC)$ est
+\[
+2y+z-2=0.
+\]
+\end{enumerate}
+
+\item On note $H$ le projeté orthogonal du point $O$ sur le plan $(SBC)$.
+
+\begin{enumerate}
+\item Justifier qu'une représentation paramétrique de la droite $(OH)$ est
+
+\[
+\left\{
+\begin{array}{l}
+x=0\\
+y=2t\\
+z=t
+\end{array}
+\right.
+\qquad t\in\mathbb R.
+\]
+
+\item Calculer les coordonnées du point $H$.
+\item En déduire que la distance du point $O$ au plan $(SBC)$ est environ égale à $0{,}283~$cm
+
+\end{enumerate}
+
+\end{enumerate}
+
+\subsection*{Partie C}
+
+On se propose ici de retrouver le résultat de la partie B par une autre méthode.
+
+\begin{enumerate}
+\item On rappelle que le volume d'une pyramide est donné par
+\[
+V=\frac13\times \text{aire de la base}\times \text{hauteur}.
+\]
+
+\begin{enumerate}
+\item Calculer le volume de la pyramide $SABCD$.
+\item En déduire que le volume de la pyramide $OCBS$ est environ égal à
+\[
+1,33 \ \text{cm}^3.
+\]
+\end{enumerate}
+
+\item Déterminer l'aire du triangle $SBC$.
+
+\item Déduire des questions précédentes que la distance du point $O$ au plan $(SBC)$ est
+\[
+0{,}289\ \text{cm}.
+\]
+\end{enumerate}
+
+\newpage
+
+\section*{Exercice 4 : }
+\addcontentsline{toc}{section}{Exercice 4 : analyse continue}
+
+On considère la fonction $f$ définie sur $\mathbb R$ par
+
+\[
+f(x)=5\ln(x^2+1)-3x
+\]
+
+et on admet que la fonction $f$ est dérivable sur $\mathbb R$.
+
+On note $\mathcal C_f$ sa courbe représentative dans un repère orthonormé du plan, dont le tracé est le suivant. 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\linewidth]{image.png}
+\end{figure}
+\begin{enumerate}
+\item Conjecturer, à l'aide de la représentation graphique de la fonction $f$, les intervalles de $\mathbb R$ sur lesquels la fonction $f$ semble convexe ou concave.
+
+\item Déterminer, en justifiant, la limite de la fonction $f$ en $-\infty$.
+
+\item
+\begin{enumerate}
+\item Démontrer que, pour tout $x$ réel strictement positif,
+\[
+f(x)=x\left(\frac{10\ln x}{x}-3\right)+5\ln\!\left(1+\frac1{x^2}\right).
+\]
+
+\item Déterminer, en justifiant, la limite de la fonction $f$ en $+\infty$.
+\end{enumerate}
+
+\item
+\begin{enumerate}
+\item Démontrer que, pour tout réel $x$,
+\[
+f'(x)=\frac{-3x^2+10x-3}{x^2+1}.
+\]
+
+\item Étudier les variations de la fonction $f$ sur $\mathbb R$.
+\end{enumerate}
+
+\item On admet que la fonction $f$ est deux fois dérivable sur $\mathbb R$ et que pour tout réel $x$,
+
+\[
+f''(x)=\frac{-10x^2+10}{(x^2+1)^2}.
+\]
+
+\begin{enumerate}
+\item Valider ou rejeter la conjecture faite à la question 1.
+\item Déterminer l'équation réduite de la tangente à la courbe $\mathcal C_f$ au point d'abscisse $1$.
+\item En déduire que pour tout $x>1$,
+\[
+\ln(x^2+1)<x+\ln(2)-1.
+\]
+\end{enumerate}
+
+\end{enumerate}
+
+
+\end{document}
